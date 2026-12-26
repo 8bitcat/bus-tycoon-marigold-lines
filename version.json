@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "title": "First version",
- "zip": "app-paket/marigold-1.0.0.zip",
- "sha256": "fce9b2cb06d99ab574de5c4b39a4253a73e69bb577923be49b5a2f22885d367b"
+ "version": "1.0.1",
+ "title": "New graphics, Station Square and safer taps",
+ "zip": "app-paket/marigold-1.0.1.zip",
+ "sha256": "48066a532da99f8e83640063ad0e589155c7dc9fd6fe2b3c91acb2daec35d9c0"
 }
