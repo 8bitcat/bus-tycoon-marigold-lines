@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
- "title": "New graphics, Station Square and safer taps",
- "zip": "app-paket/marigold-1.0.1.zip",
- "sha256": "48066a532da99f8e83640063ad0e589155c7dc9fd6fe2b3c91acb2daec35d9c0"
+ "version": "1.0.2",
+ "title": "A new loading screen with Grandma and the bus shows how far the game has loaded",
+ "zip": "app-paket/marigold-1.0.2.zip",
+ "sha256": "c4611300c8de290ea490fd1c0a9a1ed99627aaf356ba1616b44eb2a05c38c6f5"
 }
