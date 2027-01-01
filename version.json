@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
- "title": "A new loading screen with Grandma and the bus shows how far the game has loaded",
- "zip": "app-paket/marigold-1.0.2.zip",
- "sha256": "c4611300c8de290ea490fd1c0a9a1ed99627aaf356ba1616b44eb2a05c38c6f5"
+ "version": "1.1.0",
+ "title": "Windmere: a new island with guided tours and four bus companies",
+ "zip": "app-paket/marigold-1.1.0.zip",
+ "sha256": "209f7b100d4f05f68ace644544f8e1f861ceac2065701c17d74413a37cce5b4b"
 }
